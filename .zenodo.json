@@ -3,9 +3,19 @@
   "upload_type": "software",
   "description": "<p>Symbolic curvature computations, numerical evaluations, interval-arithmetic proofs and the Lean 4 formalization of the main theorem behind the paper \"Shape-independent quantum-inequality bounds on the curvature radius of warp-drive walls\". See README.md for the mapping from each result of the paper to a script.</p>",
   "creators": [
-    {"name": "Morita, Ryosuke", "affiliation": "Independent Researcher"}
+    {
+      "name": "Morita, Ryosuke",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0004-1984-8981"
+    }
   ],
   "license": "MIT",
-  "keywords": ["warp drive", "quantum energy inequality", "general relativity", "interval arithmetic", "Lean 4"],
+  "keywords": [
+    "warp drive",
+    "quantum energy inequality",
+    "general relativity",
+    "interval arithmetic",
+    "Lean 4"
+  ],
   "version": "1.0.0"
 }

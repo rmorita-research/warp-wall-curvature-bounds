@@ -8,6 +8,7 @@ authors:
   - family-names: "Morita"
     given-names: "Ryosuke"
     affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0004-1984-8981"
 license: MIT
 repository-code: "https://github.com/rmorita-research/warp-wall-curvature-bounds"
 abstract: >-
