@@ -3,7 +3,7 @@ message: "If you use this code, please cite the paper and this software archive.
 type: software
 title: "Code for: Shape-independent quantum-inequality bounds on the curvature radius of warp-drive walls"
 version: "1.0.0"
-date-released: "DATE_RELEASED"
+date-released: "2026-12-20"
 authors:
   - family-names: "Morita"
     given-names: "Ryosuke"
