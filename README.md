@@ -1,6 +1,8 @@
 # Code for "Shape-independent quantum-inequality bounds on the curvature radius of warp-drive walls"
 
-Author: Ryosuke Morita (Independent Researcher). Each release is archived on Zenodo.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25453560.svg)](https://doi.org/10.5281/zenodo.25453560)
+
+Author: Ryosuke Morita (Independent Researcher, ORCID [0009-0004-1984-8981](https://orcid.org/0009-0004-1984-8981)). Each release is archived on Zenodo: version 1.0.0, the version cited in the paper, is https://doi.org/10.5281/zenodo.25453560; https://doi.org/10.5281/zenodo.25453559 always resolves to the latest version.
 
 This repository contains the symbolic and numerical checks behind the paper's theorems and its numerical section.
 
