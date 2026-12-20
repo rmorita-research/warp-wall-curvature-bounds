@@ -1,0 +1,8 @@
+(a) outer edge, constant lapse
+   depth 1e-01: axis of motion 7.451e-06   equator 0.034155
+   depth 3e-02: axis of motion 9.990e-07   equator 0.032853
+   depth 1e-02: axis of motion 1.294e-07   equator 0.032822
+(b) inner edge, depth 1e-3 W, equator; d_y ln N needed for G_nx = 0: 2000.003470
+   grad N = 0, Hess N = 1e-4 I : 0.032812
+   Hess N = 0, d_y ln N = above: 4.910e-04
+   N = 1                       : 0.032823

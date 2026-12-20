@@ -1,0 +1,24 @@
+closed form max e^{-8z} sinh(2z)/2 = 0.046476
+points (x, y, z) = (s*a_x, 1e-4, 0) with a_x = 1 except for the oblate walls (a_x = a); s = -0.5, -0.0625, 0.3
+config             s=-0.5000  s=-0.0625  s=+0.3000   (ratio = sup_u e^{-8z}(-G(u,u)) / |Riem|_E)
+alc v=0.1             0.046476     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 3.9e-06
+alc v=0.5             0.046476     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 3.8e-06
+alc v=1               0.046475     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 3.4e-06
+alc v=2               0.046473     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 1.7e-06
+alc v=5               0.046459     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 6.9e-07
+alc v=10              0.046409     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 3.4e-07
+ripple ak=2           0.031639     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 1.9e-07
+ripple ak=4           0.004365     0.046476     0.045734   |Riem|_E/max(grid) at s=-0.0625: 5.3e-07
+ripple ak=8           0.000074     0.046472     0.004337   |Riem|_E/max(grid) at s=-0.0625: 7.4e-06
+steps n=4             0.046476     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 2.0e-12
+steps n=16            0.046476     0.046476     0.046476   |Riem|_E/max(grid) at s=-0.0625: 3.5e-12
+oblate a=0.25         0.045806     0.046476     0.046475   |Riem|_E/max(grid) at s=-0.0625: 1.1e-07
+oblate a=0.05         0.010555     0.046475     0.046222   |Riem|_E/max(grid) at s=-0.0625: 4.3e-09
+lapse A=1 v=2         0.000012     0.000007     0.000002   |Riem|_E/max(grid) at s=-0.0625: 1.2e-03
+lapse A=3 v=2         0.000001     0.000001     0.000000   |Riem|_E/max(grid) at s=-0.0625: 5.0e-03
+lapse A=10 v=2        0.000000     0.000000     0.000000   |Riem|_E/max(grid) at s=-0.0625: 8.5e-03
+lapse A=30 v=2        0.000000     0.000000     0.000000   |Riem|_E/max(grid) at s=-0.0625: 1.5e-02
+lapse A=100 v=2       0.000000     0.000000     0.000000   |Riem|_E/max(grid) at s=-0.0625: 3.4e-02
+lapse A=300 v=2       0.000000     0.000000     0.000000   |Riem|_E/max(grid) at s=-0.0625: 7.4e-02
+lapse A=100 v=0.5     0.000000     0.000000     0.000000   |Riem|_E/max(grid) at s=-0.0625: 3.4e-02
+lapse A=100 v=5       0.000000     0.000000     0.000000   |Riem|_E/max(grid) at s=-0.0625: 3.4e-02

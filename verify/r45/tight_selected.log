@@ -1,0 +1,21 @@
+alc v=0.1          p=(-0.0250,0.9758) eta=0.05004  eps_D=0.11: eps=0.0778  Lambda x1.65
+alc v=0.5          p=(0.0000,1.0008) eta=0.14278  eps_D=0.11: eps=0.0830  Lambda x1.45
+alc v=1            p=(0.0000,1.0008) eta=0.15249  eps_D=0.11: eps=0.1000  Lambda x1.00
+alc v=2            p=(0.0000,1.0008) eta=0.15524  eps_D=0.11: eps=0.1000  Lambda x1.00
+alc v=5            p=(0.0000,1.0008) eta=0.15604  eps_D=0.11: eps=0.1000  Lambda x1.00
+alc v=10           p=(0.0000,1.0257) eta=0.15645  eps_D=0.11: eps=0.1000  Lambda x1.00
+ripple ak=2        p=(-0.1875,1.1880) eta=0.07539  eps_D=0.11: eps=0.1000  Lambda x1.00
+ripple ak=4        p=(0.1625,0.4639) eta=0.04668  eps_D=0.11: eps=0.1000  Lambda x1.00
+ripple ak=8        p=(-0.2000,0.0020) eta=0.04463  eps_D=0.11: eps=0.0807  Lambda x1.54
+steps n=4          p=(-0.0250,1.1006) eta=0.15402  eps_D=0.11: eps=0.0832  Lambda x1.44
+steps n=16         p=(0.0000,1.0008) eta=0.15145  eps_D=0.11: eps=0.1000  Lambda x1.00
+oblate a=0.25      p=(0.0000,0.9508) eta=0.07671  eps_D=0.11: eps=0.1000  Lambda x1.00
+oblate a=0.05      p=(-0.0075,0.8509) eta=0.00992  eps_D=0.11: eps=0.0832  Lambda x1.44
+lapse A=1 v=2      p=(0.0000,1.0008) eta=0.08436  eps_D=0.11: eps=0.1000  Lambda x1.00
+lapse A=3 v=2      p=(0.0000,1.0008) eta=0.02532  eps_D=0.11: eps=0.1000  Lambda x1.00
+lapse A=10 v=2     p=(-0.0750,1.1880) eta=0.01123  eps_D=0.11: eps=0.0895  Lambda x1.25
+lapse A=30 v=2     p=(0.1375,1.1755) eta=0.00702  eps_D=0.11: eps=0.0914  Lambda x1.20
+lapse A=100 v=2    p=(1.1875,0.2392) eta=0.00619  eps_D=0.11: eps=0.0883  Lambda x1.28
+lapse A=300 v=2    p=(1.1250,0.4514) eta=0.00613  eps_D=0.11: eps=0.0879  Lambda x1.30
+lapse A=100 v=0.5  p=(1.1250,0.4514) eta=0.00613  eps_D=0.11: eps=0.0878  Lambda x1.30
+lapse A=100 v=5    p=(0.1250,1.1755) eta=0.00655  eps_D=0.11: eps=0.0921  Lambda x1.18

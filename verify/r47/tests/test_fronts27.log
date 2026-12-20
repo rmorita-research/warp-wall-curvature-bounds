@@ -1,0 +1,4 @@
+f0=0.30 N0=2 v=2 zeta=0.40: support diff without corners 1.12e-02 tau, with corners 1.84e-03 tau (true-img signed: min -1.8e-03 max -5.9e-05); corner sets 2000/2000, A-to-B distance 7.1e-02 tau
+f0=0.00 N0=1 v=2 zeta=0.25: support diff without corners 2.06e-02 tau, with corners 1.54e-03 tau (true-img signed: min -1.5e-03 max 3.5e-05); corner sets 2000/2000, A-to-B distance 6.8e-02 tau
+f0=0.50 N0=50 v=2 zeta=0.25: support diff without corners 1.19e-02 tau, with corners 1.69e-03 tau (true-img signed: min -1.7e-03 max -4.2e-05); corner sets 2000/2000, A-to-B distance 5.7e-02 tau
+f0=0.37 N0=1 v=2 zeta=0.90: support diff without corners 1.22e-02 tau, with corners 2.95e-03 tau (true-img signed: min -3.0e-03 max 1.2e-04); corner sets 2000/2000, A-to-B distance 1.6e-01 tau

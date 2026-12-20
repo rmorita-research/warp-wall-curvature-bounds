@@ -1,0 +1,51 @@
+[
+  {
+    "sign": 1,
+    "type": "moving",
+    "boxes": 560,
+    "fails": 0,
+    "min_radius": 0.9476702735278619,
+    "min_kappa": 0.9010852775657211,
+    "max_eps_over_kappa": 0.09908455791404264,
+    "max_C2_share": 0.1558095545941877,
+    "max_final_ratio": 0.7478414598567937,
+    "y_test": 0.7799149870161567
+  },
+  {
+    "sign": -1,
+    "type": "moving",
+    "boxes": 560,
+    "fails": 0,
+    "min_radius": 0.9961979851118944,
+    "min_kappa": 0.9289235433134053,
+    "max_eps_over_kappa": 0.10674365469535808,
+    "max_C2_share": 0.054061415705092486,
+    "max_final_ratio": 0.9470158912354745,
+    "y_test": 0.6802911877822005
+  },
+  {
+    "sign": 1,
+    "type": "static",
+    "boxes": 4096,
+    "fails": 0,
+    "min_radius": 0.9507615445719213,
+    "min_kappa": 0.9267216738968925,
+    "max_eps_over_kappa": 0.10788392448581799,
+    "max_C2_share": 0.009126169309983353,
+    "max_final_ratio": 0.6841229371462402,
+    "y_test": 0.7731159579852113
+  },
+  {
+    "sign": -1,
+    "type": "static",
+    "boxes": 4096,
+    "fails": 0,
+    "min_radius": 0.9990759800000782,
+    "min_kappa": 0.997301765772413,
+    "max_eps_over_kappa": 0.1002827957387796,
+    "max_C2_share": 0.02361335216446254,
+    "max_final_ratio": 0.9733487304580221,
+    "y_test": 0.8061661494482402
+  }
+]
+EXIT 0

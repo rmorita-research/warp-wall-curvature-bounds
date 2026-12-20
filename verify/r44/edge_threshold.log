@@ -1,0 +1,4 @@
+N=1 v=0.5  threshold depth d*=0.0629 W  ratio=0.0330  ell_E/W=0.764  factor=2.000  W <= 2.33e+03 l_P
+N=1 v=2    threshold depth d*=0.0428 W  ratio=0.0330  ell_E/W=0.460  factor=2.000  W <= 3.87e+03 l_P
+N=1 v=10   threshold depth d*=0.0259 W  ratio=0.0330  ell_E/W=0.264  factor=2.000  W <= 6.74e+03 l_P
+N=50 v=2    threshold depth d*=0.0833 W  ratio=0.0329  ell_E/W=2.372  factor=2.000  W <= 751 l_P

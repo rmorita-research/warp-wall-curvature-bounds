@@ -1,0 +1,16 @@
+exact 9/(50 sqrt30) = 0.03286335345030997
+max_z e^{-8z} sinh2z/(2sqrt2) = 0.03286335343757507
+n=(0, 1, 0) v=0.3 N=1  outer 0.03286  inner 0.03286
+n=(0, 1, 0) v=0.3 N=50  outer 0.03286  inner 0.03286
+n=(0, 1, 0) v=2 N=1  outer 0.03286  inner 0.03286
+n=(0, 1, 0) v=2 N=50  outer 0.03286  inner 0.03286
+n=(0, 1, 0) v=10 N=1  outer 0.03286  inner 0.03286
+n=(0, 1, 0) v=10 N=50  outer 0.03286  inner 0.03286
+n=(0, 0.6, 0.8) v=0.3 N=1  outer 0.03286  inner 0.03286
+n=(0, 0.6, 0.8) v=0.3 N=50  outer 0.03286  inner 0.03286
+n=(0, 0.6, 0.8) v=2 N=1  outer 0.03286  inner 0.03286
+n=(0, 0.6, 0.8) v=2 N=50  outer 0.03286  inner 0.03286
+n=(0, 0.6, 0.8) v=10 N=1  outer 0.03286  inner 0.03286
+n=(0, 0.6, 0.8) v=10 N=50  outer 0.03286  inner 0.03286
+n=(0.905,0.302,0.302) v=2  outer 0.00370  inner 0.03284 (n_x != 0, for information)
+n=(0.905,0.302,0.302) v=10  outer 0.00050  inner 0.03284 (n_x != 0, for information)

@@ -1,0 +1,7 @@
+nonzero T comps: 187  G frame: {(1, 1): (N_yy + N_zz)/N0, (1, 2): -N_xy/N0, (1, 3): -N_xz/N0, (2, 1): -N_xy/N0, (2, 2): (N_xx + N_zz)/N0, (2, 3): -N_yz/N0, (3, 1): -N_xz/N0, (3, 2): -N_yz/N0, (3, 3): (N_xx + N_yy)/N0}
+
+real	0m26.207s
+user	0m25.778s
+sys	0m0.072s
+entries 272 272 mismatches 0 AGREE
+exit 0

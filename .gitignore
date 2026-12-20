@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/logs/
+/recheck.log
+/run_v.log
+verify/r40/T_regen.pkl
+verify/r38/P_regen.pkl
+lean/.lake/
+lean/Axioms.lean
+.DS_Store

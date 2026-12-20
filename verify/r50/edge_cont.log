@@ -1,0 +1,53 @@
+closed forms: max e^{-8z} sinh2z/(2 sqrt2) = 0.032863, /2 = 0.046476, 1/(2K8) = 4.320000e-03
+spherical shell, N=1, continuous maximization
+ depth 1e-01
+   outer edge, axis of motion         ratio 1.216771e-05   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   outer edge, equator                ratio 3.419984e-02   [e=(-1.000,+0.000,+0.000) zeta=0.1229]
+   inner edge, axis of motion         ratio 4.336992e-03   [e=(+0.064,+0.899,-0.433) zeta=0.2544]
+   inner edge, equator                ratio 3.423349e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1229]
+ depth 3e-02
+   outer edge, axis of motion         ratio 3.481233e-06   [e=(-1.000,-0.000,+0.000) zeta=0.1277]
+   outer edge, equator                ratio 3.289458e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1276]
+   inner edge, axis of motion         ratio 7.802074e-03   [e=(+1.000,+0.000,+0.000) zeta=0.1277]
+   inner edge, equator                ratio 3.290447e-02   [e=(-1.000,+0.000,+0.000) zeta=0.1276]
+ depth 1e-02
+   outer edge, axis of motion         ratio 1.156629e-06   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+   outer edge, equator                ratio 3.286306e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+   inner edge, axis of motion         ratio 3.888749e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+   inner edge, equator                ratio 3.286634e-02   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+ depth 1e-03
+   outer edge, axis of motion         ratio 1.156130e-07   [e=(-1.000,+0.000,-0.000) zeta=0.1277]
+   outer edge, equator                ratio 3.286319e-02   [e=(+1.000,+0.000,+0.000) zeta=0.1277]
+   inner edge, axis of motion         ratio 4.647480e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   inner edge, equator                ratio 3.286352e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+planar wall f = phi(-x/W), N=1 (normal = e_x)
+   inner edge depth 1e-01             ratio 4.320000e-03   [e=(-0.000,+0.998,-0.057) zeta=0.2554]
+   outer edge depth 1e-01             ratio 0.000000e+00   [zeta=0]
+   inner edge depth 1e-02             ratio 4.320000e-03   [e=(-0.000,-0.979,+0.203) zeta=0.2554]
+   outer edge depth 1e-02             ratio 0.000000e+00   [zeta=0]
+   inner edge depth 1e-03             ratio 4.320000e-03   [e=(-0.000,-0.979,+0.203) zeta=0.2554]
+   outer edge depth 1e-03             ratio 0.000000e+00   [zeta=0]
+finite depth d = 1e-3 W below the inner edge, equator (cf. verify/r49/edge_depth.py)
+   d_y ln N = 1/r - phi''/(W phi') = 2000.003470
+   grad N = 0, Hess N = 1e-4 I        ratio 3.285279e-02   [e=(-1.000,+0.000,+0.000) zeta=0.1277]
+   Hess N = 0, d_y ln N as above      ratio 4.909836e-04   [zeta=0]
+   N = 1                              ratio 3.286352e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+inner edge on the axis of motion, depth 1e-4 W: dependence on v, R/W and constant N
+   v=0.5 R/W=10 N=1                   ratio 4.647580e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   v=0.5 R/W=10 N=50                  ratio 4.647580e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+   v=0.5 R/W=100 N=1                  ratio 4.647580e-02   [e=(-1.000,+0.000,+0.000) zeta=0.1277]
+   v=0.5 R/W=100 N=50                 ratio 4.647580e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   v=0.5 R/W=1000 N=1                 ratio 4.647580e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   v=0.5 R/W=1000 N=50                ratio 4.647580e-02   [e=(-1.000,+0.000,-0.000) zeta=0.1277]
+   v=2 R/W=10 N=1                     ratio 4.647580e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   v=2 R/W=10 N=50                    ratio 4.647580e-02   [e=(-1.000,-0.000,-0.000) zeta=0.1277]
+   v=2 R/W=100 N=1                    ratio 4.647580e-02   [e=(-1.000,+0.000,+0.000) zeta=0.1277]
+   v=2 R/W=100 N=50                   ratio 4.647580e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   v=2 R/W=1000 N=1                   ratio 4.647579e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]
+   v=2 R/W=1000 N=50                  ratio 4.647580e-02   [e=(-1.000,+0.000,-0.000) zeta=0.1277]
+   v=10 R/W=10 N=1                    ratio 4.647580e-02   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+   v=10 R/W=10 N=50                   ratio 4.647580e-02   [e=(+1.000,+0.000,+0.000) zeta=0.1277]
+   v=10 R/W=100 N=1                   ratio 4.647580e-02   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+   v=10 R/W=100 N=50                  ratio 4.647580e-02   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+   v=10 R/W=1000 N=1                  ratio 4.647555e-02   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+   v=10 R/W=1000 N=50                 ratio 4.647580e-02   [e=(+1.000,+0.000,-0.000) zeta=0.1277]

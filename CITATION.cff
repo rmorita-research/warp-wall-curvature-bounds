@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software archive."
+type: software
+title: "Code for: Shape-independent quantum-inequality bounds on the curvature radius of warp-drive walls"
+version: "1.0.0"
+date-released: "DATE_RELEASED"
+authors:
+  - family-names: "Morita"
+    given-names: "Ryosuke"
+    affiliation: "Independent Researcher"
+license: MIT
+repository-code: "https://github.com/rmorita-research/warp-wall-curvature-bounds"
+abstract: >-
+  Symbolic curvature computations, numerical evaluations, interval-arithmetic
+  proofs and the Lean 4 formalization of the main theorem behind the paper
+  "Shape-independent quantum-inequality bounds on the curvature radius of
+  warp-drive walls".
+keywords:
+  - warp drive
+  - quantum energy inequality
+  - general relativity
+  - interval arithmetic
+  - Lean 4

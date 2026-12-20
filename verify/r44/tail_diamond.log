@@ -1,0 +1,6 @@
+max tau0/r(p) = 0.3000, max zeta_M = 0.3021
+smallest radius of the causal diamonds (estimate): 0.6823 r(p)  -> exterior if r(p) >= 1.466 R1
+boxes: 1120; factor > 2 in 166 boxes, max factor 3.179
+boxes containing u = 0: factor 1.068 - 3.082
+tau0^2 max_D|Riem|_E: max 0.0286 (eps_D^2 = 0.02), exceeds 0.02 in 10 boxes; at boxes containing u = 0 it is 6.83e-03 (-> 0 as u -> 0)
+with tau_E = eps*ell_E as in the condition: radius cosh(zeta)*tau_E: max 0.0331, above 0.02 in 10 boxes, u=0 boxes 8.10e-03; radius of r41 (cosh zeta_M tau_E N_max/N_min): max 0.0344, above 0.02 in 29 boxes, u=0 boxes 8.19e-03

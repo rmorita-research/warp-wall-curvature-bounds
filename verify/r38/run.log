@@ -1,0 +1,2 @@
+c>0: 86 boxes, all verified: YES;  rho_min >= 0.94599, kappa_adm >= 0.91300, C2 eps^2/(38 eta0) <= 0.01128, ell_E/max(8.0e3,452.8x) <= 0.73922
+c<0: 107 boxes, all verified: YES;  rho_min >= 0.97715, kappa_adm >= 0.95746, C2 eps^2/(38 eta0) <= 0.04861, ell_E/max(8.0e3,452.8x) <= 0.99989

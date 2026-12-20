@@ -1,0 +1,6 @@
+1/(2K8) = 4.320000e-03   max e^{-8z} sinh2z / 2 = 0.046476
+ outer edge, f_rr > 0 (E > 0 dominant)    E=+4.00e+00 B=-2.00e-06                                      ratio 2.323790e-08   [e=(+1.000,-0.000,+0.000) zeta=0.1277]
+ outer edge, f_rr < 0 (E < 0 dominant)    E=-4.00e+00 B=-2.00e-06                                      ratio 4.320000e-03   [e=(-0.000,-0.836,-0.548) zeta=0.2554]
+ inner edge, cos^2-like (B dominant)      E=-4.00e-08 B=-2.00e-06                                      ratio 4.646653e-02   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+ inner edge, (1-f) f_rr > 0 dominant      E=+4.00e-04 B=-2.00e-08                                      ratio 2.323790e-06   [e=(+1.000,-0.000,-0.000) zeta=0.1277]
+ inner edge, (1-f) f_rr < 0 dominant      E=-4.00e-04 B=-2.00e-08                                      ratio 4.320000e-03   [e=(-0.000,-0.832,-0.554) zeta=0.2554]

@@ -1,0 +1,8 @@
+lapse A=1 v=2      |grad ln N|=0.01  tau0: R/R_ball=2.121 ball 1.016 ellipsoid 1.011   tau_E: R/R_ball=2.121 ball 1.016 ellipsoid 1.011   eps(ellipsoid, tau0)=0.1000
+lapse A=3 v=2      |grad ln N|=0.01  tau0: R/R_ball=1.546 ball 1.000 ellipsoid 1.000   tau_E: R/R_ball=1.546 ball 1.000 ellipsoid 1.000   eps(ellipsoid, tau0)=0.1000
+lapse A=10 v=2     |grad ln N|=3.68  tau0: R/R_ball=1.747 ball 2.025 ellipsoid 1.718   tau_E: R/R_ball=1.861 ball 2.091 ellipsoid 1.767   eps(ellipsoid, tau0)=0.1000
+lapse A=30 v=2     |grad ln N|=3.89  tau0: R/R_ball=1.465 ball 1.717 ellipsoid 1.534   tau_E: R/R_ball=1.554 ball 1.759 ellipsoid 1.567   eps(ellipsoid, tau0)=0.1000
+lapse A=100 v=2    |grad ln N|=4.62  tau0: R/R_ball=1.365 ball 2.106 ellipsoid 1.934   tau_E: R/R_ball=1.466 ball 2.234 ellipsoid 2.051   eps(ellipsoid, tau0)=0.1000
+lapse A=300 v=2    |grad ln N|=4.69  tau0: R/R_ball=1.369 ball 2.132 ellipsoid 1.938   tau_E: R/R_ball=1.470 ball 2.260 ellipsoid 2.053   eps(ellipsoid, tau0)=0.1000
+lapse A=100 v=0.5  |grad ln N|=4.64  tau0: R/R_ball=1.371 ball 2.142 ellipsoid 1.934   tau_E: R/R_ball=1.480 ball 2.282 ellipsoid 2.058   eps(ellipsoid, tau0)=0.1000
+lapse A=100 v=5    |grad ln N|=3.99  tau0: R/R_ball=1.433 ball 1.664 ellipsoid 1.497   tau_E: R/R_ball=1.522 ball 1.703 ellipsoid 1.528   eps(ellipsoid, tau0)=0.1000

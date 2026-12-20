@@ -1,0 +1,2 @@
+oblate a=0.05  r44 pair p=(-0.0144,1.0632) eta=0.01064 ball=1.949 image=2.479 flow=1.67 kappa_adm=0.6650 (eps_0 >= 0.150) C2=1.03 (two-sided 1.03)
+ripple ak=4    r44 pair p=(-0.2625,1.4876) eta=0.04891 ball=1.879 image=2.574 flow=1.56 kappa_adm=0.6392 (eps_0 >= 0.156) C2=0.846 (two-sided 0.846)

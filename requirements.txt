@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy
+sympy>=1.12
+matplotlib
+# optional, only for geodesic/geodesic_lambda.py:
+# jax[cpu]>=0.4

@@ -1,0 +1,3 @@
+ripple8 {'eta_tilde': np.float64(0.046412300806924635), 'eul_sup': np.float64(0.025548274725579405), 'Lambda': np.float64(1.6214110859331883), 'rhomax': np.float64(12369.652637067478)}
+lapse100 {'eta_tilde': np.float64(0.006192179901498919), 'eul_sup': np.float64(3.563541991362681e-05), 'Lambda': np.float64(106.12805095749866), 'rhomax': np.float64(211.75603524277923)}
+oblate {'eta_tilde': np.float64(0.03730977987741865), 'eul_sup': np.float64(0.011878575051796946), 'Lambda': np.float64(1.6790163546095738), 'rhomax': np.float64(63042.976539675525)}

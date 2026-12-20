@@ -1,0 +1,4 @@
+(i) linear lapse g=3: max |T_exact - t| / Dt over 800 rays and 3 times = 6.89e-13 (null error 6e-13)
+(ii) alc v=0.5        flow=0.25: max (t_ray - T_min_family)/t_ray = 0.00e+00 (a positive value would contradict minimality), max |T_min - t_ray|/t_ray = 2.70e-07
+(ii) ripple ak=4      flow=0.79: max (t_ray - T_min_family)/t_ray = 0.00e+00 (a positive value would contradict minimality), max |T_min - t_ray|/t_ray = 5.02e-07
+(ii) lapse A=100 v=2  flow=0.03: max (t_ray - T_min_family)/t_ray = 0.00e+00 (a positive value would contradict minimality), max |T_min - t_ray|/t_ray = 6.19e-07

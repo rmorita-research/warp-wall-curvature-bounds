@@ -1,0 +1,48 @@
+step W/40, box to rho_e = R + 20 W (lapse: R + 20*0.6), form raw
+sphere W=0.2 (W/R=0.133) grid 2200x1100  bound=1.3196e-03  Lambda<=8893
+sphere W=0.4 (W/R=0.267) grid 1900x950  bound=1.2178e-03  Lambda<=9257
+sphere W=0.8 (W/R=0.533) grid 1750x875  bound=9.7609e-04  Lambda<=1.034e+04
+prolate a=2            grid 3800x950  bound=1.7213e-03  Lambda<=7786
+oblate a=2             grid 1900x1900  bound=5.2193e-04  Lambda<=1.414e+04
+prolate a=4            grid 7600x950  bound=1.8956e-03  Lambda<=7420
+oblate a=4             grid 1900x3800  bound=1.5100e-04  Lambda<=2.629e+04
+sphere+lapse A=3       grid 2700x1350  bound=1.1751e-03  Lambda<=9424
+sphere+lapse A=30      grid 2700x1350  bound=1.7471e-03  Lambda<=7729
+weakest: oblate a=4  bound=1.51002e-04  Lambda<=26289.2 (from the unrounded value)
+
+step W/40, box to rho_e = R + 20 W (lapse: R + 20*0.6), form even
+sphere W=0.2 (W/R=0.133) grid 2200x1100  bound=1.3196e-03  Lambda<=8893
+sphere W=0.4 (W/R=0.267) grid 1900x950  bound=1.2178e-03  Lambda<=9257
+sphere W=0.8 (W/R=0.533) grid 1750x875  bound=9.7223e-04  Lambda<=1.036e+04
+prolate a=2            grid 3800x950  bound=1.7213e-03  Lambda<=7787
+oblate a=2             grid 1900x1900  bound=5.2192e-04  Lambda<=1.414e+04
+prolate a=4            grid 7600x950  bound=1.8956e-03  Lambda<=7420
+oblate a=4             grid 1900x3800  bound=1.5100e-04  Lambda<=2.629e+04
+sphere+lapse A=3       grid 2700x1350  bound=1.1751e-03  Lambda<=9424
+sphere+lapse A=30      grid 2700x1350  bound=1.7471e-03  Lambda<=7729
+weakest: oblate a=4  bound=1.51000e-04  Lambda<=26289.3 (from the unrounded value)
+
+step W/80, box to rho_e = R + 20 W (lapse: R + 20*0.6), form even
+sphere W=0.2 (W/R=0.133) grid 4400x2200  bound=1.3196e-03  Lambda<=8893
+sphere W=0.4 (W/R=0.267) grid 3800x1900  bound=1.2178e-03  Lambda<=9257
+sphere W=0.8 (W/R=0.533) grid 3500x1750  bound=9.7224e-04  Lambda<=1.036e+04
+prolate a=2            grid 7600x1900  bound=1.7213e-03  Lambda<=7787
+oblate a=2             grid 3800x3800  bound=5.2192e-04  Lambda<=1.414e+04
+prolate a=4            grid 15200x1900  bound=1.8956e-03  Lambda<=7420
+oblate a=4             grid 3800x7600  bound=1.5100e-04  Lambda<=2.629e+04
+sphere+lapse A=3       grid 5400x2700  bound=1.1751e-03  Lambda<=9424
+sphere+lapse A=30      grid 5400x2700  bound=1.7471e-03  Lambda<=7729
+weakest: oblate a=4  bound=1.51000e-04  Lambda<=26289.3 (from the unrounded value)
+
+step W/40, box to rho_e = R + 30 W (lapse: R + 30*0.6), form even
+sphere W=0.2 (W/R=0.133) grid 3000x1500  bound=1.3196e-03  Lambda<=8893
+sphere W=0.4 (W/R=0.267) grid 2700x1350  bound=1.2178e-03  Lambda<=9257
+sphere W=0.8 (W/R=0.533) grid 2550x1275  bound=9.7223e-04  Lambda<=1.036e+04
+prolate a=2            grid 5400x1350  bound=1.7213e-03  Lambda<=7787
+oblate a=2             grid 2700x2700  bound=5.2192e-04  Lambda<=1.414e+04
+prolate a=4            grid 10800x1350  bound=1.8956e-03  Lambda<=7420
+oblate a=4             grid 2700x5400  bound=1.5100e-04  Lambda<=2.629e+04
+sphere+lapse A=3       grid 3900x1950  bound=1.1751e-03  Lambda<=9424
+sphere+lapse A=30      grid 3900x1950  bound=1.7471e-03  Lambda<=7729
+weakest: oblate a=4  bound=1.51000e-04  Lambda<=26289.3 (from the unrounded value)
+
